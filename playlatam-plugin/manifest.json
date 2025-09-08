@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "PlayLatam Plugin",
+  "version": "1.0",
+  "description": "Una base para crear un plugin de Chrome.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.playlatam.net/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "128": "icons/play-latam-logo-w.png"
+    }
+  }
+}

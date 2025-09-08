@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Tabla PlayLatam</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+<h1>
+  <a href="https://www.playlatam.net/" target="_blank" style="text-decoration: none; color: inherit;">
+    PlayLatam
+  </a>
+</h1>
+
+  <div class="controls">
+    <button id="refresh">🔄 Refresh</button>
+
+    <div>
+      <label for="cityFilter">Ciudad:</label>
+      <select id="cityFilter">
+        <option value="all">Todas</option>
+      </select>
+    </div>
+
+    <div>
+      <label for="badgeFilter">Juego:</label>
+      <select id="badgeFilter">
+        <option value="all">Todos</option>
+      </select>
+    </div>
+
+    <div>
+      <label>Torneos:</label>
+      <div id="tournamentFilters">
+        <label><input type="checkbox" value="Regular Sanctioned Tournament"> Regular Sanctioned Tournament</label><br>
+        <label><input type="checkbox" value="League Challenge"> League Challenge</label><br>
+        <label><input type="checkbox" value="League Cup"> League Cup</label><br>
+        <label><input type="checkbox" value="Prerelease"> Prerelease</label><br>
+      </div>
+    </div>
+  </div>
+
+  <div id="resultado">Cargando...</div>
+  <script src="popup.js"></script>
+</body>
+</html>

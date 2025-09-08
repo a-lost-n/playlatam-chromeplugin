@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 10px;
+  background: #fafafa;
+  width: 420px;
+}
+
+h1 {
+  font-size: 16px;
+}
+
+.controls {
+  margin-bottom: 10px;
+}
+
+button, select {
+  padding: 6px 10px;
+  margin-right: 6px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 10px;
+  font-size: 12px;
+}
+
+table, th, td {
+  border: 1px solid #333;
+  padding: 4px;
+}
+
+tr {
+  transition: background 0.2s;
+}
+
+tr:hover {
+  background: #e6f2ff;
+}
+
+select[multiple] {
+  width: 100%;
+  height: auto;
+}
+
