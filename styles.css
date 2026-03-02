@@ -1,7 +1,8 @@
 body {
   font-family: Arial, sans-serif;
   padding: 10px;
-  background: #fafafa;
+  background: #00695c;
+  color: white;
   width: 420px;
 }
 
@@ -11,6 +12,7 @@ h1 {
 
 .controls {
   margin-bottom: 10px;
+  background: #00695c;
 }
 
 button, select {
@@ -35,6 +37,8 @@ table {
   width: 100%;
   margin-top: 10px;
   font-size: 12px;
+  background: #fafafa;
+  color: black;
 }
 
 table, th, td {
@@ -55,3 +59,39 @@ select[multiple] {
   height: auto;
 }
 
+/* Pairings link icon styling */
+.pairings-link {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 8px;
+  text-decoration: none;
+  color: #007bff;
+}
+.pairings-link:hover {
+  color: #0056b3;
+}
+.pairings-link .material-icons {
+  font-size: 16px;
+  line-height: 1;
+}
+
+/* Event type row colors */
+tr.event-regular { background-color: #c8e6c9; }
+tr.event-regular td { color: black; }
+tr.event-regular:hover { background-color: #a5d6a7; }
+
+tr.event-league-challenge { background-color: #bbdefb; }
+tr.event-league-challenge td { color: black; }
+tr.event-league-challenge:hover { background-color: #90caf9; }
+
+tr.event-league-cup { background-color: #ffcdd2; }
+tr.event-league-cup td { color: black; }
+tr.event-league-cup:hover { background-color: #ffb3b3; }
+
+tr.event-prerelease { background-color: #fff59d; }
+tr.event-prerelease td { color: black; }
+tr.event-prerelease:hover { background-color: #fff176; }
+
+tr.event-special-championship { background-color: #e5b6f7; }
+tr.event-special-championship td { color: black; }
+tr.event-special-championship:hover { background-color: #d585f5; }
